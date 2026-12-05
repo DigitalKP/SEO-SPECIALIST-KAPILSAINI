@@ -1,576 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Case Study: AEO & Authority Building for EmiratesVisaOnline | Kapil Saini SEO</title>
-    <meta name="description" content="How I improved EmiratesVisaOnline.com authority through backlink outreach, FAQ schema, and AEO strategy, growing referring domains from 832 to 973.">
-    <meta name="keywords" content="EmiratesVisaOnline SEO, backlink building, referring domains growth, AEO strategy, featured snippets, AI search optimization">
-    <link rel="canonical" href="https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/case-studies/emiratesvisaonline.html">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #2563eb;
-            --primary-dark: #1d4ed8;
-            --accent: #10b981;
-            --dark: #0f172a;
-            --light: #f8fafc;
-            --gray: #64748b;
-            --success-soft: #ecfdf5;
-            --blue-soft: #eff6ff;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            line-height: 1.6;
-            color: var(--dark);
-            background: var(--light);
-        }
-
-        .container {
-            max-width: 980px;
-            margin: 0 auto;
-            padding: 2rem;
-        }
-
-        .back-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--primary);
-            text-decoration: none;
-            margin-bottom: 2rem;
-            font-weight: 500;
-        }
-
-        .case-header {
-            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
-            color: white;
-            padding: 4rem 2rem;
-            border-radius: 16px;
-            margin-bottom: 3rem;
-            text-align: center;
-        }
-
-        .case-header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-        }
-
-        .case-header .domain {
-            font-size: 1.25rem;
-            opacity: 0.92;
-        }
-
-        .results-bar {
-            display: flex;
-            justify-content: center;
-            gap: 4rem;
-            margin-top: 2rem;
-            flex-wrap: wrap;
-        }
-
-        .result-item {
-            text-align: center;
-        }
-
-        .result-number {
-            font-size: 3rem;
-            font-weight: 800;
-            display: block;
-        }
-
-        .section {
-            background: white;
-            padding: 3rem;
-            border-radius: 14px;
-            margin-bottom: 2rem;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-        }
-
-        .section h2 {
-            color: var(--primary);
-            margin-bottom: 1.5rem;
-            font-size: 1.5rem;
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .aeo-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            margin-top: 1.5rem;
-        }
-
-        .aeo-card {
-            background: var(--light);
-            padding: 2rem;
-            border-radius: 12px;
-        }
-
-        .aeo-card h3 {
-            color: var(--accent);
-            margin-bottom: 1rem;
-        }
-
-        .backlink-tactics {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-            margin-top: 1.5rem;
-        }
-
-        .tactic-box {
-            background: linear-gradient(135deg, #eff6ff, #e0f2fe);
-            padding: 1.5rem;
-            border-radius: 8px;
-            text-align: center;
-        }
-
-        .tactic-box i {
-            font-size: 2rem;
-            color: var(--primary);
-            margin-bottom: 0.75rem;
-        }
-
-        .tactic-box h4 {
-            margin-bottom: 0.5rem;
-        }
-
-        .proof-section {
-            background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
-            border: 1px solid #dbeafe;
-        }
-
-        .proof-intro {
-            color: var(--gray);
-            font-size: 1rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .proof-highlight-row {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1rem;
-            margin-bottom: 2rem;
-        }
-
-        .proof-highlight {
-            background: var(--blue-soft);
-            border: 1px solid #dbeafe;
-            border-radius: 14px;
-            padding: 1.25rem;
-            text-align: center;
-        }
-
-        .proof-highlight strong {
-            display: block;
-            font-size: 1.6rem;
-            color: var(--primary);
-            margin-bottom: 0.35rem;
-        }
-
-        .proof-highlight span {
-            font-size: 0.9rem;
-            color: var(--gray);
-        }
-
-        .proof-gallery {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 1.5rem;
-        }
-
-        .proof-card {
-            background: white;
-            border: 1px solid #e2e8f0;
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .proof-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
-        }
-
-        .proof-card img {
-            width: 100%;
-            display: block;
-            height: auto;
-            background: #f8fafc;
-        }
-
-        .proof-content {
-            padding: 1.25rem 1.25rem 1.5rem;
-        }
-
-        .proof-label {
-            display: inline-block;
-            padding: 0.35rem 0.8rem;
-            border-radius: 999px;
-            background: #dbeafe;
-            color: #1d4ed8;
-            font-size: 0.8rem;
-            font-weight: 700;
-            margin-bottom: 0.85rem;
-        }
-
-        .proof-content h3 {
-            font-size: 1.12rem;
-            color: var(--dark);
-            margin-bottom: 0.5rem;
-        }
-
-        .proof-content p {
-            color: var(--gray);
-            font-size: 0.96rem;
-            line-height: 1.65;
-        }
-
-        .proof-note {
-            margin-top: 1.5rem;
-            padding: 1rem 1.25rem;
-            border-left: 4px solid var(--accent);
-            background: var(--success-soft);
-            border-radius: 10px;
-            color: #166534;
-        }
-
-        .snippet-preview {
-            background: white;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            padding: 1.5rem;
-            margin: 1rem 0;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-
-        .snippet-title {
-            color: #1a0dab;
-            font-size: 1.1rem;
-            margin-bottom: 0.5rem;
-            text-decoration: underline;
-        }
-
-        .snippet-url {
-            color: #006621;
-            font-size: 0.9rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .snippet-desc {
-            color: #545454;
-            line-height: 1.5;
-        }
-
-        .metrics-highlight {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.5rem;
-            margin: 2rem 0;
-        }
-
-        .metric-highlight-box {
-            text-align: center;
-            padding: 1.5rem;
-            background: var(--light);
-            border-radius: 12px;
-        }
-
-        .metric-highlight-box i {
-            font-size: 2rem;
-            color: var(--accent);
-            margin-bottom: 0.75rem;
-        }
-
-        .cta-section {
-            background: var(--dark);
-            color: white;
-            padding: 3rem;
-            border-radius: 12px;
-            text-align: center;
-            margin-top: 3rem;
-        }
-
-        .cta-button {
-            display: inline-block;
-            background: var(--accent);
-            color: white;
-            padding: 1rem 2rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: 600;
-            margin-top: 1rem;
-        }
-
-        footer {
-            text-align: center;
-            padding: 3rem 2rem;
-            color: var(--gray);
-        }
-
-        @media (max-width: 768px) {
-            .aeo-grid,
-            .proof-gallery {
-                grid-template-columns: 1fr;
-            }
-
-            .proof-highlight-row,
-            .metrics-highlight {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .results-bar {
-                gap: 2rem;
-            }
-
-            .case-header h1 {
-                font-size: 2rem;
-            }
-
-            .section {
-                padding: 2rem;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report 03: Off-Page Authority &amp; FAQ Schema — emiratesvisaonline.com | Kapil Saini</title>
+  <meta name="description" content="Editorial SEO case study for emiratesvisaonline.com: growing referring domains from 832 to 973 (+141, +16.9%) between Dec 2025 and Feb 2026 alongside FAQPage schema.">
+  <meta name="author" content="Kapil Saini">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/case-studies/emiratesvisaonline.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Report 03: Referring Domain Growth (832 to 973) — emiratesvisaonline.com">
+  <meta property="og:description" content="Controlled off-page link acquisition lifting referring domains by +141 (+16.9%) paired with snippet-ready FAQPage schema.">
+  <meta property="og:url" content="https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/case-studies/emiratesvisaonline.html">
+  <meta property="og:image" content="https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/assets/og-image.jpg">
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/plus-jakarta-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/design-system.css">
 </head>
 <body>
-    <div class="container">
-        <a href="../index.html#cases" class="back-link"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+  <a class="skip-link" href="#main-content">Skip to report content</a>
 
-        <header class="case-header">
-            <h1>AEO & Authority Building Strategy</h1>
-            <div class="domain">emiratesvisaonline.com</div>
-            <div class="results-bar">
-                <div class="result-item">
-                    <span class="result-number">973</span>
-                    <span style="opacity: 0.9;">Referring Domains</span>
-                </div>
-                <div class="result-item">
-                    <span class="result-number">+141</span>
-                    <span style="opacity: 0.9;">Growth Achieved</span>
-                </div>
-                <div class="result-item">
-                    <span class="result-number">16.9%</span>
-                    <span style="opacity: 0.9;">Authority Lift</span>
-                </div>
-            </div>
-        </header>
-
-        <div class="section">
-            <h2><i class="fas fa-brain"></i> The AEO Vision</h2>
-            <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
-                With Google SGE and AI search engines transforming how users discover information, I implemented a comprehensive <strong>Answer Engine Optimization (AEO)</strong> strategy for EmiratesVisaOnline.com to capture visibility in the new search landscape.
-            </p>
-
-            <div class="aeo-grid">
-                <div class="aeo-card">
-                    <h3><i class="fas fa-robot"></i> AI Search Optimization</h3>
-                    <ul style="list-style: none; margin-top: 1rem;">
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Structured for SGE</li>
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Bing Copilot ready</li>
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Entity recognition</li>
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Contextual answers</li>
-                    </ul>
-                </div>
-                <div class="aeo-card">
-                    <h3><i class="fas fa-star"></i> Featured Snippet Strategy</h3>
-                    <ul style="list-style: none; margin-top: 1rem;">
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Paragraph snippets</li>
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> List snippets</li>
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Table snippets</li>
-                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.5rem;"></i> Video snippets</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <div class="section">
-            <h2><i class="fas fa-link"></i> Backlink Building Campaign</h2>
-            <p style="margin-bottom: 1.5rem;">Executed a focused backlink acquisition strategy from early January through February, aimed at improving authority signals and growing the site's referring domain profile.</p>
-
-            <div class="backlink-tactics">
-                <div class="tactic-box">
-                    <i class="fas fa-envelope-open-text"></i>
-                    <h4>Outreach Campaign</h4>
-                    <p style="font-size: 0.9rem; color: var(--gray);">Targeted placements on travel and visa-relevant websites</p>
-                </div>
-                <div class="tactic-box">
-                    <i class="fas fa-folder-open"></i>
-                    <h4>Niche Citations</h4>
-                    <p style="font-size: 0.9rem; color: var(--gray);">Authority-focused directory and business listing coverage</p>
-                </div>
-                <div class="tactic-box">
-                    <i class="fas fa-newspaper"></i>
-                    <h4>Editorial Mentions</h4>
-                    <p style="font-size: 0.9rem; color: var(--gray);">Relevant mentions designed to strengthen trust signals</p>
-                </div>
-                <div class="tactic-box">
-                    <i class="fas fa-handshake"></i>
-                    <h4>Partnership Links</h4>
-                    <p style="font-size: 0.9rem; color: var(--gray);">Strategic relationship-driven links with contextual relevance</p>
-                </div>
-            </div>
-
-            <div style="background: #f0fdf4; border-left: 4px solid var(--accent); padding: 1.5rem; border-radius: 8px; margin-top: 2rem;">
-                <strong>Results:</strong> Referring domains improved from <strong>832</strong> at the start of the campaign to <strong>973</strong> by the end phase, reinforcing stronger authority and better organic trust signals.
-            </div>
-        </div>
-
-        <div class="section proof-section">
-            <h2><i class="fas fa-chart-line"></i> Referring Domain Growth Proof</h2>
-            <p class="proof-intro">
-                This proof section captures the actual authority lift achieved during the backlink campaign. I started work on <strong>5 January</strong> with a referring domain count of <strong>832</strong> and pushed that to <strong>973</strong> by the campaign finish in February.
-            </p>
-
-            <div class="proof-highlight-row">
-                <div class="proof-highlight">
-                    <strong>832</strong>
-                    <span>Starting Referring Domains</span>
-                </div>
-                <div class="proof-highlight">
-                    <strong>973</strong>
-                    <span>Ending Referring Domains</span>
-                </div>
-                <div class="proof-highlight">
-                    <strong>+141</strong>
-                    <span>Net Domain Growth</span>
-                </div>
-                <div class="proof-highlight">
-                    <strong>16.9%</strong>
-                    <span>Campaign Increase</span>
-                </div>
-            </div>
-
-            <div class="proof-gallery">
-                <article class="proof-card">
-                    <img src="../assets/emiratesvisaonline-start-832.jpeg" alt="EmiratesVisaOnline referring domains at 832 before campaign start">
-                    <div class="proof-content">
-                        <span class="proof-label">Campaign Start</span>
-                        <h3>Baseline Authority Snapshot</h3>
-                        <p>
-                            This screenshot shows the pre-growth stage, where the site was sitting at <strong>832 referring domains</strong> before the authority-building work began.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="proof-card">
-                    <img src="../assets/emiratesvisaonline-end-973.jpeg" alt="EmiratesVisaOnline referring domains at 973 after campaign growth">
-                    <div class="proof-content">
-                        <span class="proof-label">Campaign Result</span>
-                        <h3>Authority Growth After Execution</h3>
-                        <p>
-                            After structured outreach and link acquisition, the referring domain count climbed to <strong>973</strong>, proving a measurable improvement in off-page authority.
-                        </p>
-                    </div>
-                </article>
-            </div>
-
-            <div class="proof-note">
-                <strong>What this proves:</strong> the backlink campaign did not just create links, it created an observable authority jump that supports stronger ranking potential and better long-term organic performance.
-            </div>
-        </div>
-
-        <div class="section">
-            <h2><i class="fas fa-question-circle"></i> FAQ Schema Implementation</h2>
-            <p style="margin-bottom: 1.5rem;">Built comprehensive FAQ sections with structured data to capture featured snippets and voice search:</p>
-
-            <div class="snippet-preview">
-                <div class="snippet-title">How to apply for Emirates visa online?</div>
-                <div class="snippet-url">emiratesvisaonline.com › apply-emirates-visa</div>
-                <div class="snippet-desc">
-                    <strong>Step 1:</strong> Fill online application form<br>
-                    <strong>Step 2:</strong> Upload required documents<br>
-                    <strong>Step 3:</strong> Pay visa fee securely<br>
-                    <strong>Step 4:</strong> Receive e-visa via email
-                </div>
-            </div>
-
-            <div class="snippet-preview">
-                <div class="snippet-title">Emirates visa processing time</div>
-                <div class="snippet-url">emiratesvisaonline.com › visa-processing-time</div>
-                <div class="snippet-desc">
-                    Standard processing: 3-5 business days<br>
-                    Express processing: 24-48 hours<br>
-                    Urgent processing: 4-8 hours
-                </div>
-            </div>
-
-            <p style="margin-top: 1.5rem; color: var(--gray);">
-                <i class="fas fa-info-circle" style="color: var(--primary);"></i>
-                Implemented FAQPage schema across key informational pages to improve snippet visibility and support AI-friendly answer formats.
-            </p>
-        </div>
-
-        <div class="section">
-            <h2><i class="fas fa-chart-bar"></i> Performance Metrics</h2>
-            <div class="metrics-highlight">
-                <div class="metric-highlight-box">
-                    <i class="fas fa-link"></i>
-                    <div style="font-size: 1.75rem; font-weight: 800; color: var(--accent);">832</div>
-                    <div style="color: var(--gray);">Campaign Start</div>
-                </div>
-                <div class="metric-highlight-box">
-                    <i class="fas fa-arrow-up"></i>
-                    <div style="font-size: 1.75rem; font-weight: 800; color: var(--accent);">973</div>
-                    <div style="color: var(--gray);">Campaign End</div>
-                </div>
-                <div class="metric-highlight-box">
-                    <i class="fas fa-plus-circle"></i>
-                    <div style="font-size: 1.75rem; font-weight: 800; color: var(--accent);">+141</div>
-                    <div style="color: var(--gray);">Domain Increase</div>
-                </div>
-                <div class="metric-highlight-box">
-                    <i class="fas fa-chart-pie"></i>
-                    <div style="font-size: 1.75rem; font-weight: 800; color: var(--accent);">16.9%</div>
-                    <div style="color: var(--gray);">Growth Rate</div>
-                </div>
-            </div>
-        </div>
-
-        <div class="section">
-            <h2><i class="fas fa-lightbulb"></i> Key Learnings</h2>
-            <div style="background: var(--light); padding: 2rem; border-radius: 12px;">
-                <ol style="margin-left: 1.5rem; line-height: 2;">
-                    <li><strong>Authority compounds when relevance is controlled:</strong> focused backlinks created clearer trust signals than random volume-heavy campaigns.</li>
-                    <li><strong>AEO works better with trust:</strong> structured answers perform more strongly when the domain itself shows better authority indicators.</li>
-                    <li><strong>Proof matters in SEO storytelling:</strong> before-and-after snapshots make the case study more believable and portfolio-ready.</li>
-                    <li><strong>Steady growth beats noisy spikes:</strong> a clean authority lift is easier to explain and more valuable for long-term organic positioning.</li>
-                </ol>
-            </div>
-        </div>
-
-        <div class="cta-section">
-            <h2>Need SEO Growth Backed by Real Proof?</h2>
-            <p style="opacity: 0.9; margin: 1rem 0;">I build SEO systems that combine authority growth, structured content, and measurable search performance.</p>
-            <a href="mailto:kapilsaini.dm@gmail.com" class="cta-button"><i class="fas fa-envelope"></i> Discuss Your Project</a>
-        </div>
-
-        <footer>
-            <p>&copy; 2026 Kapil Saini | <a href="../index.html" style="color: var(--primary);">Back to Portfolio</a></p>
-        </footer>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-mark">
+        <span class="brand-name">Kapil Saini</span>
+        <span class="brand-meta">Research Report 03</span>
+      </a>
+      <nav aria-label="Report navigation">
+        <ul class="nav-desktop">
+          <li><a href="../index.html#performance">Performance</a></li>
+          <li><a href="../index.html#cases" aria-current="page">Case Studies</a></li>
+          <li><a href="../index.html#technical-seo">Technical SEO</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="../assets/Kapil_Saini_Resume.pdf" class="nav-resume-link" download>Resume PDF</a>
+      </div>
     </div>
+  </header>
 
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        "headline": "Case Study: AEO and Authority Building for EmiratesVisaOnline",
-        "description": "How backlink outreach and AEO strategy helped EmiratesVisaOnline.com grow referring domains from 832 to 973.",
-        "author": {
-            "@type": "Person",
-            "name": "Kapil Saini"
-        },
-        "datePublished": "2026-04-05",
-        "mainEntityOfPage": "https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/case-studies/emiratesvisaonline.html"
-    }
-    </script>
+  <main id="main-content">
+    <section class="report-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Portfolio</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#cases">Case Studies</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">emiratesvisaonline.com</span>
+        </nav>
+
+        <span class="eyebrow">Report 03 · Off-Page Authority &amp; FAQ Schema</span>
+        <h1 class="display-title" style="margin-top: var(--space-3); max-width: 22ch;">
+          Controlled Referring Domain Growth on <em>emiratesvisaonline.com</em>
+        </h1>
+        <p class="section-intro" style="margin-top: var(--space-4);">
+          Reversing a months-long backlink decline through relevance-screened travel outreach, editorial mentions, and niche citations—lifting referring domains from 832 to 973 (+141 net domains, +16.9%) while deploying structured FAQ schema.
+        </p>
+
+        <dl class="report-meta-bar">
+          <div class="report-meta-cell">
+            <dt>Baseline Domains</dt>
+            <dd class="mono-num">832</dd>
+          </div>
+          <div class="report-meta-cell">
+            <dt>Post-Campaign Domains</dt>
+            <dd class="is-teal mono-num">973</dd>
+          </div>
+          <div class="report-meta-cell">
+            <dt>Net Authority Lift</dt>
+            <dd class="mono-num">+141 (+16.9%)</dd>
+          </div>
+          <div class="report-meta-cell">
+            <dt>Campaign Window</dt>
+            <dd style="font-family: var(--font-mono); font-size: 0.92rem; padding-top: 0.3rem;">Dec 2025 – Feb 2026</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="container report-body">
+      <aside class="report-toc" aria-label="Table of contents">
+        <span class="mono-label">Contents</span>
+        <ol>
+          <li><a href="#intro">01 · Introduction</a></li>
+          <li><a href="#challenge">02 · Business Challenge</a></li>
+          <li><a href="#diagnosis">03 · SEO Diagnosis</a></li>
+          <li><a href="#strategy">04 · Strategy</a></li>
+          <li><a href="#execution">05 · Execution</a></li>
+          <li><a href="#evidence">06 · Archived Evidence</a></li>
+          <li><a href="#outcomes">07 · Outcomes</a></li>
+          <li><a href="#lessons">08 · Lessons Learned</a></li>
+        </ol>
+      </aside>
+
+      <article class="report-article">
+        <section id="intro" class="report-section">
+          <span class="mono-label">01 · Introduction</span>
+          <h2>Pairing Off-Page Trust with Extractable Answers</h2>
+          <p>
+            On-page optimization and structured data only achieve their ceiling when backed by credible domain authority. For <strong>emiratesvisaonline.com</strong>, the objective was twofold: rebuild clean referring-domain momentum and structure core visa pages for featured snippets and AI answer discovery.
+          </p>
+        </section>
+
+        <section id="challenge" class="report-section">
+          <span class="mono-label">02 · Business Challenge</span>
+          <h2>Eroding Backlink Profile Entering Q1 2026</h2>
+          <p>
+            Historical referring-domain tracking showed steady link attrition from mid-2025 down to a trough of <strong>832 referring domains</strong> by December 2025 / early January 2026—weakening competitive authority against rival UAE visa portals.
+          </p>
+        </section>
+
+        <section id="diagnosis" class="report-section">
+          <span class="mono-label">03 · SEO Diagnosis</span>
+          <h2>Authority Gap &amp; Unstructured FAQ Content</h2>
+          <ul>
+            <li><strong>Link Decay Outpaced Acquisition:</strong> No systematic outreach or citation pipeline existed to replace lost links.</li>
+            <li><strong>Missing Structured Q&amp;A Signals:</strong> High-frequency traveler questions (application steps, standard vs. express processing timelines) lacked concise snippet formatting and <code>FAQPage</code> JSON-LD.</li>
+          </ul>
+        </section>
+
+        <section id="strategy" class="report-section">
+          <span class="mono-label">04 · Strategy</span>
+          <h2>Four-Channel White-Hat Authority &amp; AEO Architecture</h2>
+          <ol>
+            <li><strong>Contextual Travel Outreach:</strong> Secure editorial placements on travel, tourism, and regional expat publications.</li>
+            <li><strong>Authority Citations &amp; Directories:</strong> Build clean, verified business listings in high-trust directories.</li>
+            <li><strong>Editorial &amp; Partnership Mentions:</strong> Diversify anchor profiles with branded and natural contextual links.</li>
+            <li><strong>Snippet-Ready FAQ Architecture:</strong> Add step-by-step lists, comparison timelines, and validated <code>FAQPage</code> + <code>BreadcrumbList</code> schema.</li>
+          </ol>
+        </section>
+
+        <section id="execution" class="report-section">
+          <span class="mono-label">05 · Execution</span>
+          <h2>January–February Outreach Sprint &amp; Schema Rollout</h2>
+          <p>
+            Starting January 5, 2026 from a verified baseline of 832 referring domains, I ran competitor backlink gap audits in Ahrefs/SEMrush, vetted prospects for topical relevance, executed placements through February, and deployed structured FAQ blocks targeting procedural queries such as Emirates visa application steps and processing times.
+          </p>
+        </section>
+
+        <section id="evidence" class="report-section">
+          <span class="mono-label">06 · Archived Evidence</span>
+          <h2>Before &amp; After Referring Domain Captures</h2>
+          <div class="evidence-grid evidence-grid-2">
+            <figure class="evidence-figure">
+              <picture>
+                <source type="image/webp" srcset="../assets/img/evidence/emiratesvisaonline-start-832.webp">
+                <img src="../assets/emiratesvisaonline-start-832.jpeg" width="764" height="380" alt="Referring domains chart showing baseline of 832 domains in December 2025 before campaign start" loading="lazy">
+              </picture>
+              <figcaption>
+                <strong>Evidence 3A — Pre-Campaign Baseline (Dec 2025 / Jan 5 Start):</strong> Referring domain count sitting at <strong>832</strong> following prior link decay.
+              </figcaption>
+            </figure>
+
+            <figure class="evidence-figure">
+              <picture>
+                <source type="image/webp" srcset="../assets/img/evidence/emiratesvisaonline-end-973.webp">
+                <img src="../assets/emiratesvisaonline-end-973.jpeg" width="701" height="389" alt="Referring domains chart showing growth to 973 domains in January 2026 and sustained retention through April 2026" loading="lazy">
+              </picture>
+              <figcaption>
+                <strong>Evidence 3B — Post-Campaign Lift (Jan – Apr 2026):</strong> Referring domains climbed to <strong>973</strong> (+141 net domains, +16.9%) and held cleanly through April 2026 without link churn.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="outcomes" class="report-section">
+          <span class="mono-label">07 · Outcomes</span>
+          <h2>Verified Authority Metrics</h2>
+          <div class="table-scroll">
+            <table class="editorial-table">
+              <thead><tr><th>Indicator</th><th>Start (Dec 2025)</th><th>Result (Jan – Feb 2026)</th><th>Net Change</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Referring Domains</strong></td><td class="mono-num">832</td><td class="is-positive">973</td><td class="is-positive">+141 (+16.9%)</td></tr>
+                <tr><td><strong>Retention Through Apr 2026</strong></td><td>Declining trend</td><td class="is-positive">Sustained ~975 plateau</td><td>Reversal held</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="lessons" class="report-section">
+          <span class="mono-label">08 · Lessons Learned</span>
+          <h2>Operational Takeaways</h2>
+          <ol>
+            <li><strong>Relevance prevents link churn:</strong> Vetted travel and compliance links remained live months after acquisition, creating a durable authority plateau rather than a temporary spike.</li>
+            <li><strong>Authority multiplies AEO impact:</strong> Structured FAQ and snippet blocks gain traction faster when domain-level trust indicators are rising concurrently.</li>
+          </ol>
+
+          <div class="btn-group" style="margin-top: var(--space-6); padding-top: var(--space-5); border-top: 1px solid var(--rule-hairline);">
+            <a href="seo.html" class="btn btn-primary">Next Report: Generative SEO &amp; AI Visibility &rarr;</a>
+            <a href="../index.html#contact" class="btn btn-secondary">Contact Kapil Saini</a>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Kapil Saini · Research Report 03 (emiratesvisaonline.com)</p>
+      <div class="footer-links">
+        <a href="../index.html">Home</a>
+        <a href="dubaivisitsvisa.html">Report 01</a>
+        <a href="uaevisaonline.html">Report 02</a>
+        <a href="seo.html">Report 04</a>
+        <a href="carwash.html">Report 05</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Controlled Referring Domain Growth and FAQ Schema on emiratesvisaonline.com",
+    "description": "Off-page SEO case study lifting referring domains from 832 to 973 (+141, +16.9%) between Dec 2025 and Feb 2026.",
+    "author": { "@type": "Person", "name": "Kapil Saini", "url": "https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/" },
+    "datePublished": "2026-04-05",
+    "dateModified": "2026-12-06",
+    "mainEntityOfPage": "https://digitalkp.github.io/SEO-SPECIALIST-KAPILSAINI/case-studies/emiratesvisaonline.html"
+  }
+  </script>
 </body>
 </html>
