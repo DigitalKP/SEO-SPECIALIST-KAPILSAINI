@@ -1,12 +1,12 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "lastVerified": "2026-12-06",
   "owner": {
     "name": "Kapil Saini",
     "role": "SEO Specialist",
-    "positioning": "AEO & GEO Strategist · SEO Content Specialist · Off-Page SEO Expert",
-    "currentTitle": "SEO Executive",
-    "currentEmployer": "Boolment Software Solutions",
+    "positioning": "GBP & Local Business Expert · AEO & GEO Strategist · Off-Page SEO Specialist",
+    "currentTitle": "SEO Specialist",
+    "currentEmployer": "GRQ Digital",
     "location": "Gurgaon / Delhi NCR, India",
     "email": "kapilsaini.dm@gmail.com",
     "phone": "+91 73554 66659",
@@ -35,17 +35,37 @@
     ]
   },
   "headlineProof": {
-    "id": "dvv-impressions-growth",
-    "value": "~3×",
-    "exactValue": "2.58× period-over-period (476K → 1.23M impressions)",
-    "label": "Organic impression expansion on DubaiVisitVisa.com",
-    "project": "dubaivisitsvisa.com",
-    "period": "Dec 18, 2025 – Apr 18, 2026 (GSC Compare)",
-    "source": "Google Search Console",
-    "evidenceAsset": "assets/dubaivisitsvisa-before-after-comparison.png",
-    "caseStudyUrl": "case-studies/dubaivisitsvisa.html"
+    "id": "grq-gbp-and-dvv-growth",
+    "value": "100",
+    "exactValue": "100 GBP buyer interactions (67 direction requests, 15 calls, 13 chat clicks) + 111 Generative AI clicks (12.8K impr., cognihab.com) + ~3× impressions on DubaiVisitVisa",
+    "label": "Verified Local Buyer Actions & AI Search Demand",
+    "project": "GRQ Digital · cognihab.com · dubaivisitsvisa.com",
+    "period": "Aug 31 – Nov 27, 2026 (GSC/GBP) & Dec 18, 2025 – Apr 18, 2026 (GSC)",
+    "source": "Google Business Profile Performance & Google Search Console",
+    "evidenceAsset": "assets/grq-gbp-interactions-sep-nov-2026.png",
+    "caseStudyUrl": "case-studies/grq-cognihab.html"
   },
   "proofStrip": [
+    {
+      "id": "grq-gbp-interactions",
+      "metric": "100",
+      "subMetric": "67 direction requests · 15 calls · 13 chat clicks",
+      "label": "High-intent Google Business Profile buyer actions",
+      "project": "GRQ Digital — Local GBP Strategy",
+      "period": "Sept 2026 – Nov 2026",
+      "source": "Google Business Profile Performance",
+      "evidenceUrl": "case-studies/grq-cognihab.html#evidence"
+    },
+    {
+      "id": "cognihab-genai",
+      "metric": "111",
+      "subMetric": "12.8K impressions · 0.9% CTR in Google Generative AI",
+      "label": "Direct clicks from Google Generative AI features",
+      "project": "cognihab.com (GRQ Digital)",
+      "period": "31 Aug – 27 Nov 2026 (3 months)",
+      "source": "Google Search Console (Generative AI)",
+      "evidenceUrl": "case-studies/grq-cognihab.html#evidence"
+    },
     {
       "id": "dvv-gsc-compare",
       "metric": "~3×",
@@ -55,146 +75,107 @@
       "period": "Dec 18, 2025 – Apr 18, 2026",
       "source": "Google Search Console (Compare)",
       "evidenceUrl": "case-studies/dubaivisitsvisa.html#evidence"
-    },
-    {
-      "id": "uae-content-expansion",
-      "metric": "+361",
-      "subMetric": "~50K impressions across expanded UAE landing pages",
-      "label": "Incremental clicks from UAE content expansion",
-      "project": "UAE Visa Landing-Page Expansion",
-      "period": "Reported period (28–90d cohort)",
-      "source": "Google Search Console",
-      "evidenceUrl": "case-studies/uaevisaonline.html#evidence",
-      "needsExactDateRange": true
-    },
-    {
-      "id": "evo-referring-domains",
-      "metric": "+141",
-      "subMetric": "832 → 973 referring domains (+16.9% lift)",
-      "label": "Net referring domain authority growth",
-      "project": "emiratesvisaonline.com",
-      "period": "Dec 2025 – Feb 2026",
-      "source": "Referring Domains Report (Backlink Tool)",
-      "evidenceUrl": "case-studies/emiratesvisaonline.html#evidence"
     }
   ],
   "charts": [
     {
-      "id": "chart-dvv-compare",
+      "id": "chart-grq-buyer-actions",
       "figure": "FIG 01",
+      "title": "Buyer-Intent GBP Actions & CogniHab Generative AI Acquisition",
+      "project": "GRQ Digital (GBP Local SEO + cognihab.com)",
+      "period": "GBP: Sept – Nov 2026 · CogniHab AI Search: 31 Aug – 27 Nov 2026",
+      "source": "Google Business Profile Performance & GSC Generative AI",
+      "evidenceLink": "case-studies/grq-cognihab.html#evidence",
+      "evidenceImage": "assets/grq-gbp-interactions-sep-nov-2026.png",
+      "summary": "Local GBP optimization generated 100 direct Business Profile interactions (67 direction requests, 15 direct calls, 13 chat clicks) converting into 10+ high-value prospective customer inquiries; AEO/GEO structuring on cognihab.com captured 111 clicks and 12.8K impressions (0.9% CTR) inside Google Generative AI features.",
+      "gbpBreakdown": [
+        { "action": "Total Business Profile Interactions", "count": 100, "share": "100%" },
+        { "action": "Direction Requests (Visit Intent)", "count": 67, "share": "67%" },
+        { "action": "Direct Phone Calls", "count": 15, "share": "15%" },
+        { "action": "Chat Clicks (Inquiry Intent)", "count": 13, "share": "13%" }
+      ],
+      "cognihabGenAI": {
+        "clicks": 111,
+        "impressions": 12800,
+        "ctr": "0.9%",
+        "period": "31 Aug – 27 Nov 2026"
+      }
+    },
+    {
+      "id": "chart-dvv-compare",
+      "figure": "FIG 02",
       "title": "Period-over-Period Search Expansion — Impressions & Clicks",
       "project": "dubaivisitsvisa.com",
       "period": "Baseline: Dec 18, 2025 – Feb 16, 2026 vs. Active: Feb 17, 2026 – Apr 18, 2026",
       "source": "Google Search Console (Web Search Compare)",
       "evidenceLink": "case-studies/dubaivisitsvisa.html#evidence",
       "evidenceImage": "assets/dubaivisitsvisa-before-after-comparison.png",
-      "summary": "Impressions climbed from 476K to 1.23M (+158.4%, approaching 3× peak daily impression run-rate), total clicks rose from 2.46K to 6.07K (+146.7%), CTR held steady at 0.5%, and average position improved from 10.7 to 7.4.",
-      "series": [
-        { "metric": "Total Clicks", "baseline": 2460, "baselineLabel": "2.46K", "active": 6070, "activeLabel": "6.07K", "delta": "+146.7%" },
-        { "metric": "Total Impressions", "baseline": 476000, "baselineLabel": "476K", "active": 1230000, "activeLabel": "1.23M", "delta": "+158.4%" },
-        { "metric": "Average Position", "baseline": 10.7, "baselineLabel": "10.7", "active": 7.4, "activeLabel": "7.4", "delta": "+3.3 pos" },
-        { "metric": "Average CTR", "baseline": 0.5, "baselineLabel": "0.5%", "active": 0.5, "activeLabel": "0.5%", "delta": "Stable" }
-      ]
+      "summary": "Impressions climbed from 476K to 1.23M (+158.4%, approaching 3× peak daily run-rate), total clicks rose from 2.46K to 6.07K (+146.7%), CTR held steady at 0.5%, and average position improved from 10.7 to 7.4."
     },
     {
       "id": "chart-dvv-trend",
-      "figure": "FIG 02",
+      "figure": "FIG 03",
       "title": "Daily Web Search Click Velocity (7,367 Total Clicks)",
       "project": "dubaivisitsvisa.com",
       "period": "Jan 19, 2026 – Apr 18, 2026 (90 days)",
       "source": "Google Search Console (Overview)",
       "evidenceLink": "case-studies/dubaivisitsvisa.html#evidence",
-      "evidenceImage": "assets/dubaivisitsvisa-performance-trend.png",
-      "summary": "Sustained inflection after technical & on-page restructuring: daily clicks moved from a ~40–50/day floor in late January to a 220+/day peak in mid-April.",
-      "points": [
-        { "date": "Jan 19", "clicks": 48, "note": "Baseline floor" },
-        { "date": "Jan 28", "clicks": 58, "note": "Technical crawl fixes live" },
-        { "date": "Feb 06", "clicks": 54, "note": "Content audit phase" },
-        { "date": "Feb 15", "clicks": 50, "note": "On-page & schema deployment" },
-        { "date": "Feb 24", "clicks": 128, "note": "First indexation breakout" },
-        { "date": "Mar 05", "clicks": 106, "note": "Cluster interlinking" },
-        { "date": "Mar 14", "clicks": 148, "note": "Mid-March surge" },
-        { "date": "Mar 23", "clicks": 66, "note": "Seasonal dip / consolidation" },
-        { "date": "Apr 01", "clicks": 76, "note": "New informational cluster indexed" },
-        { "date": "Apr 10", "clicks": 222, "note": "Peak daily clicks (GSC verified)" },
-        { "date": "Apr 18", "clicks": 172, "note": "Sustained elevated plateau" }
-      ]
+      "evidenceImage": "assets/dubaivisitsvisa-performance-trend.png"
     },
     {
       "id": "chart-uae-expansion",
-      "figure": "FIG 03",
+      "figure": "FIG 04",
       "title": "UAE Content Expansion & Top Trending Pages",
-      "project": "uaevisaonline.com (9.02K clicks · 997K impressions in 28d)",
-      "period": "Last 28 days (~Mar 22 – Apr 18, 2026) · Reported expansion cohort: +361 clicks / ~50K impressions",
+      "project": "uaevisaonline.com (9.02K clicks · 997K impressions in 28d; +361 clicks / ~50K impr. cohort)",
+      "period": "Last 28 days (~Mar 22 – Apr 18, 2026) · Reported expansion cohort",
       "source": "Google Search Console (Insights)",
       "evidenceLink": "case-studies/uaevisaonline.html#evidence",
-      "evidenceImage": "assets/uaevisaonline-trending-content-growth.png",
-      "summary": "Intent-mapped UAE informational and compliance articles drove rapid 28-day click gains across credit card salary rules, RTA fines, labour contracts, child visa policy, and immigration ban guides.",
-      "bars": [
-        { "label": "UAE Credit Card Min. Salary", "clicks": 279, "growth": "+1,744%" },
-        { "label": "Check RTA Fines Online", "clicks": 217, "growth": "+1,808%" },
-        { "label": "UAE Labour Contract (MOHRE)", "clicks": 176, "growth": "+31%" },
-        { "label": "UAE Child Visa Policy 2026", "clicks": 168, "growth": "+117%" },
-        { "label": "Remove UAE Immigration Ban", "clicks": 153, "growth": "+48%" },
-        { "label": "UAE Visa & UID Number", "clicks": 136, "growth": "+47%" },
-        { "label": "UAE Domestic Worker Law", "clicks": 122, "growth": "+87%" }
-      ]
+      "evidenceImage": "assets/uaevisaonline-trending-content-growth.png"
     },
     {
       "id": "chart-evo-authority",
-      "figure": "FIG 04",
+      "figure": "FIG 05",
       "title": "Referring Domain Trajectory (832 → 973 Domains)",
       "project": "emiratesvisaonline.com",
       "period": "Dec 2025 – Feb 2026 (Sustained through Apr 2026)",
       "source": "Referring Domains History Screenshot",
       "evidenceLink": "case-studies/emiratesvisaonline.html#evidence",
-      "evidenceImage": "assets/emiratesvisaonline-end-973.jpeg",
-      "summary": "Focused off-page outreach, niche citations, and contextual placements lifted referring domains by +141 (+16.9%) from 832 in December 2025 to 973 in January–February 2026.",
-      "points": [
-        { "date": "Oct 2025", "domains": 895, "note": "Pre-campaign drift" },
-        { "date": "Nov 2025", "domains": 842, "note": "Audit & outreach prep" },
-        { "date": "Dec 2025", "domains": 832, "note": "Campaign start baseline" },
-        { "date": "Jan 2026", "domains": 973, "note": "Post-outreach jump (+141)" },
-        { "date": "Feb 2026", "domains": 978, "note": "Campaign completion" },
-        { "date": "Apr 2026", "domains": 975, "note": "Retained authority baseline" }
-      ]
-    },
-    {
-      "id": "chart-uae-rankings",
-      "figure": "FIG 05",
-      "title": "Priority Keyword Position Progression (Page 2 → Top 5)",
-      "project": "uaevisaonline.com",
-      "period": "Reported optimization cycle (2025–2026)",
-      "source": "Rank Tracking & GSC Verification",
-      "evidenceLink": "case-studies/uaevisaonline.html#evidence",
-      "evidenceImage": "assets/uaevisaonline-keyword-ranking-results.png",
-      "summary": "Five high-intent UAE immigration and policy keywords climbed 9 to 17 positions each after intent mapping, heading architecture, and contextual internal linking.",
-      "keywords": [
-        { "query": "UAE visa ban countries", "before": 18, "after": 2, "gain": "+16" },
-        { "query": "WhatsApp call ban in UAE", "before": 16, "after": 3, "gain": "+13" },
-        { "query": "Remove UAE immigration ban", "before": 21, "after": 4, "gain": "+17" },
-        { "query": "UAE visa amnesty", "before": 14, "after": 5, "gain": "+9" },
-        { "query": "UAE visa ban types", "before": 19, "after": 5, "gain": "+14" }
-      ]
+      "evidenceImage": "assets/emiratesvisaonline-end-973.jpeg"
     }
   ],
   "caseStudies": [
     {
-      "id": "dubaivisitsvisa",
+      "id": "grq-cognihab",
       "number": "01",
+      "slug": "case-studies/grq-cognihab.html",
+      "domain": "GRQ Digital · cognihab.com & Local GBP",
+      "category": "GBP Local SEO · Generative AI (AEO/GEO) · Buyer-Intent Acquisition",
+      "title": "Driving 100 Local Buyer Interactions & 12.8K Generative AI Impressions at GRQ Digital",
+      "period": "31 Aug – 27 Nov 2026 (GSC) · Sept – Nov 2026 (GBP)",
+      "source": "Google Business Profile Performance & GSC Generative AI",
+      "headlineMetric": "100 GBP Actions · 111 AI Clicks",
+      "metrics": [
+        { "label": "GBP Interactions", "value": "100 (67 directions, 15 calls, 13 chats)", "period": "Sept – Nov 2026" },
+        { "label": "CogniHab GenAI Clicks", "value": "111 clicks · 12.8K impr. · 0.9% CTR", "period": "31 Aug – 27 Nov 2026" },
+        { "label": "Qualified Local Prospects", "value": "10+ high-value inquiries (team-reported)", "period": "Sept – Nov 2026" },
+        { "label": "Top 10 Search & AI Terms", "value": "10+ keywords (team-reported)", "period": "Jun – Nov 2026" }
+      ],
+      "evidenceAssets": [
+        "assets/grq-gbp-interactions-sep-nov-2026.png",
+        "assets/cognihab-generative-ai-gsc.jpg"
+      ],
+      "evidenceStatus": "verified_screenshots"
+    },
+    {
+      "id": "dubaivisitsvisa",
+      "number": "02",
       "slug": "case-studies/dubaivisitsvisa.html",
       "domain": "dubaivisitsvisa.com",
       "category": "Technical SEO · Content Restructure · On-Page",
       "title": "Tripling Organic Search Visibility in a High-Competition UAE Visa Market",
       "period": "Dec 18, 2025 – Apr 18, 2026",
       "source": "Google Search Console",
-      "headlineMetric": "~3× Impressions",
-      "metrics": [
-        { "label": "Impressions (Compare)", "value": "476K → 1.23M", "period": "Dec 18, 2025 – Apr 18, 2026" },
-        { "label": "Total Clicks (Compare)", "value": "2.46K → 6.07K", "period": "Dec 18, 2025 – Apr 18, 2026" },
-        { "label": "Average Position", "value": "10.7 → 7.4", "period": "Dec 18, 2025 – Apr 18, 2026" },
-        { "label": "90-Day Web Clicks", "value": "7,367", "period": "Jan 19 – Apr 18, 2026" }
-      ],
+      "headlineMetric": "476K → 1.23M Impr.",
       "evidenceAssets": [
         "assets/dubaivisitsvisa-before-after-comparison.png",
         "assets/dubaivisitsvisa-performance-trend.png",
@@ -204,20 +185,14 @@
     },
     {
       "id": "uaevisaonline",
-      "number": "02",
+      "number": "03",
       "slug": "case-studies/uaevisaonline.html",
       "domain": "uaevisaonline.com",
       "category": "Content Expansion · Keyword Mapping · On-Page SEO",
       "title": "UAE Visa Landing-Page Expansion & Top-5 Priority Keyword Capture",
-      "period": "28-day Insights (~Mar 22 – Apr 18, 2026) · Reported cohort",
+      "period": "28-day Insights (~Mar 22 – Apr 18, 2026) · Reported cohort (+361 clicks / ~50K impr.)",
       "source": "Google Search Console & Rank Tracking",
       "headlineMetric": "9.02K Clicks / 28d",
-      "metrics": [
-        { "label": "28-Day Clicks (Insights)", "value": "9.02K (+22%)", "period": "~Mar 22 – Apr 18, 2026" },
-        { "label": "28-Day Impressions", "value": "997K (+12%)", "period": "~Mar 22 – Apr 18, 2026" },
-        { "label": "Expansion Cohort Lift", "value": "+361 clicks · ~50K impr.", "period": "Reported period" },
-        { "label": "Priority Keywords", "value": "5 in Top 5 (#2–#5)", "period": "Reported optimization cycle" }
-      ],
       "evidenceAssets": [
         "assets/uaevisaonline-insights-performance-proof.png",
         "assets/uaevisaonline-trending-content-growth.png",
@@ -227,19 +202,14 @@
     },
     {
       "id": "emiratesvisaonline",
-      "number": "03",
+      "number": "04",
       "slug": "case-studies/emiratesvisaonline.html",
       "domain": "emiratesvisaonline.com",
       "category": "Off-Page SEO · Authority Building · FAQ Schema",
       "title": "Controlled Referring Domain Growth & Snippet-Ready Authority Architecture",
       "period": "Dec 2025 – Feb 2026",
       "source": "Referring Domains Report",
-      "headlineMetric": "+141 Ref. Domains",
-      "metrics": [
-        { "label": "Baseline Domains", "value": "832", "period": "Dec 2025" },
-        { "label": "Post-Campaign Domains", "value": "973", "period": "Jan – Feb 2026" },
-        { "label": "Net Growth", "value": "+141 (+16.9%)", "period": "Dec 2025 – Feb 2026" }
-      ],
+      "headlineMetric": "832 → 973 Ref. Domains",
       "evidenceAssets": [
         "assets/emiratesvisaonline-start-832.jpeg",
         "assets/emiratesvisaonline-end-973.jpeg"
@@ -248,19 +218,14 @@
     },
     {
       "id": "generative-seo",
-      "number": "04",
+      "number": "05",
       "slug": "case-studies/seo.html",
       "domain": "dubaivisitsvisa.com · uaevisaonline.com",
       "category": "AEO · GEO · Entity & Citation Architecture",
       "title": "Structuring Travel Compliance Pages for Citation in AI Answer Engines",
       "period": "Reported period (2026)",
       "source": "Live AI Output Captures (Cloud AI & Gemini)",
-      "headlineMetric": "6 Verified Captures",
-      "metrics": [
-        { "label": "Optimized Domains", "value": "2 Live Domains", "period": "2026" },
-        { "label": "Captured AI Citations", "value": "6 Screenshots (Cloud AI, Gemini)", "period": "2026" },
-        { "label": "Pages Documented", "value": "7 URLs", "period": "2026" }
-      ],
+      "headlineMetric": "6 Verified AI Captures",
       "evidenceAssets": [
         "assets/cloud-ai-uae-visa-ban-countries.png",
         "assets/cloud-ai-remove-immigration-ban.png",
@@ -273,7 +238,7 @@
     },
     {
       "id": "carwash",
-      "number": "05",
+      "number": "06",
       "slug": "case-studies/carwash.html",
       "domain": "bubblebrotherscarwash.com",
       "category": "Local SEO · Entity Schema · GBP Optimization",
@@ -281,17 +246,29 @@
       "period": "3-Month Campaign (exact dates pending export)",
       "source": "Reported Campaign Summary (GBP/GSC export pending)",
       "headlineMetric": "Top 3 Map Pack",
-      "metrics": [
-        { "label": "Reported Map Pack", "value": "Top 3 (#1–#3 across 4 queries)", "period": "3-month campaign" },
-        { "label": "Reported Booking Lift", "value": "150%+ (owner-reported; export pending)", "period": "3-month campaign" }
-      ],
       "evidenceAssets": [],
       "evidenceStatus": "placeholder_pending_export"
     }
   ],
   "experience": [
     {
-      "period": "Nov 2025 – Present",
+      "period": "10 June 2026 – Present (6 months)",
+      "role": "SEO Specialist",
+      "company": "GRQ Digital",
+      "location": "India",
+      "domains": ["cognihab.com", "Local GBP Client Accounts"],
+      "summary": "Selected by GRQ Digital as an SEO Specialist leading local search, AI search visibility, and quality-first off-page authority — focused on qualified, revenue-relevant buyer demand rather than vanity traffic.",
+      "highlights": [
+        "Built and executed a Google Business Profile (GBP) local SEO strategy from September 2026, generating 100 verified Business Profile interactions by November 2026: 67 direction requests, 15 direct calls, and 13 chat clicks.",
+        "Converted local search visibility into 10+ high-value prospective customer inquiries aligned with client revenue and booking goals.",
+        "Targeted high-intent commercial and local-decision queries so client properties surface at the exact moment buyers are ready to act.",
+        "Grew AI search visibility through AEO and GEO-structured content, earning 111 clicks, 12.8K impressions, and 0.9% CTR directly from Google's Generative AI features over 3 months (31 Aug – 27 Nov 2026, cognihab.com).",
+        "Captured 10+ top-10 keyword placements across Google Search and AI search while strengthening domain authority through relevance-first off-page outreach rather than bulk link building.",
+        "Measured and reported all buyer-action and query performance via Google Search Console and Google Business Profile Performance reports."
+      ]
+    },
+    {
+      "period": "Nov 2025 – Jun 2026",
       "role": "SEO Executive",
       "company": "Boolment Software Solutions",
       "location": "Gurgaon, India",
@@ -299,8 +276,8 @@
       "highlights": [
         "Sole SEO owner across 3 live international UAE visa domains: technical audits, on-page architecture, schema implementation, off-page authority, and AEO/GEO structuring.",
         "Expanded dubaivisitsvisa.com impressions from 476K to 1.23M and clicks from 2.46K to 6.07K (GSC Compare: Dec 18, 2025 – Apr 18, 2026) while lifting average position from 10.7 to 7.4.",
-        "Grew emiratesvisaonline.com referring domains from 832 to 973 (+141, +16.9%) via structured outreach, niche citations, and editorial placements (Dec 2025 – Feb 2026).",
-        "Engineered FAQPage, Article, and BreadcrumbList JSON-LD + direct-answer content blocks earning verified AI citations in Gemini and Cloud AI."
+        "Drove UAE informational landing-page expansion (+361 clicks / ~50K impressions in reported cohort; 9.02K clicks & 997K impressions in 28-day GSC Insights) and lifted 5 priority queries into Top 5.",
+        "Grew emiratesvisaonline.com referring domains from 832 to 973 (+141, +16.9%) via structured outreach, niche citations, and editorial placements (Dec 2025 – Feb 2026)."
       ]
     },
     {
@@ -324,38 +301,5 @@
         "Supported business operations and corporate digital presence management."
       ]
     }
-  ],
-  "publications": [
-    {
-      "title": "AEO: Answer Engine Optimization Complete Guide (2026)",
-      "category": "AEO / GEO Research",
-      "date": "April 2026",
-      "readTime": "14 min read",
-      "url": "articles/aeo.html",
-      "summary": "How to structure entities, direct answers, and schema markup so AI search systems retrieve and cite domain pages."
-    },
-    {
-      "title": "How to Increase Domain Authority of a Fresh Website in 2026",
-      "category": "Off-Page SEO",
-      "date": "August 2026",
-      "readTime": "10 min read",
-      "url": "articles/increase-domain-authority-of-fresh-website.html",
-      "summary": "Documented off-page workflow covering foundational citations, free editorial links, and smart indexing for new domains."
-    },
-    {
-      "title": "The Instagram Mirror: Off Campus Series Editorial Essay",
-      "category": "Editorial Writing",
-      "date": "May 2026",
-      "readTime": "10 min read",
-      "url": "my-writing/off-campus-series.html",
-      "summary": "Long-form cultural and narrative writing sample demonstrating editorial voice, pacing, and audience psychology."
-    }
-  ],
-  "missingDataNeededFromOwner": [
-    "Exact date range and GSC CSV export for the UAE content expansion cohort (+361 clicks / ~50K impressions)",
-    "GA4 engagement / conversion exports if business-outcome attribution is desired alongside GSC data",
-    "Google Business Profile (GBP) and local rank tracker screenshots for bubblebrotherscarwash.com",
-    "Project documentation and verified exports for CogniHab and EDIIIE (referenced in brief, not currently present in repository or resume)",
-    "Exact month/year dates for Ohm Exports (7 months) and Wilshire Pharmaceuticals (1 month) internships"
   ]
 }
