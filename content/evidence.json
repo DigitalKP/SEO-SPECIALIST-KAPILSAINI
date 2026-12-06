@@ -54,7 +54,7 @@
       "project": "GRQ Digital — Local GBP Strategy",
       "period": "Sept 2026 – Nov 2026",
       "source": "Google Business Profile Performance",
-      "evidenceUrl": "case-studies/grq-cognihab.html#evidence"
+      "evidenceUrl": "case-studies/grq-cognihab.html"
     },
     {
       "id": "cognihab-genai",
@@ -64,7 +64,7 @@
       "project": "cognihab.com (GRQ Digital)",
       "period": "31 Aug – 27 Nov 2026 (3 months)",
       "source": "Google Search Console (Generative AI)",
-      "evidenceUrl": "case-studies/grq-cognihab.html#evidence"
+      "evidenceUrl": "case-studies/grq-cognihab.html"
     },
     {
       "id": "dvv-gsc-compare",
@@ -74,7 +74,7 @@
       "project": "dubaivisitsvisa.com",
       "period": "Dec 18, 2025 – Apr 18, 2026",
       "source": "Google Search Console (Compare)",
-      "evidenceUrl": "case-studies/dubaivisitsvisa.html#evidence"
+      "evidenceUrl": "case-studies/dubaivisitsvisa.html"
     }
   ],
   "charts": [
@@ -85,7 +85,7 @@
       "project": "GRQ Digital (GBP Local SEO + cognihab.com)",
       "period": "GBP: Sept – Nov 2026 · CogniHab AI Search: 31 Aug – 27 Nov 2026",
       "source": "Google Business Profile Performance & GSC Generative AI",
-      "evidenceLink": "case-studies/grq-cognihab.html#evidence",
+      "evidenceLink": "case-studies/grq-cognihab.html",
       "evidenceImage": "assets/grq-gbp-interactions-sep-nov-2026.png",
       "summary": "Local GBP optimization generated 100 direct Business Profile interactions (67 direction requests, 15 direct calls, 13 chat clicks) converting into 10+ high-value prospective customer inquiries; AEO/GEO structuring on cognihab.com captured 111 clicks and 12.8K impressions (0.9% CTR) inside Google Generative AI features.",
       "gbpBreakdown": [
@@ -108,7 +108,7 @@
       "project": "dubaivisitsvisa.com",
       "period": "Baseline: Dec 18, 2025 – Feb 16, 2026 vs. Active: Feb 17, 2026 – Apr 18, 2026",
       "source": "Google Search Console (Web Search Compare)",
-      "evidenceLink": "case-studies/dubaivisitsvisa.html#evidence",
+      "evidenceLink": "case-studies/dubaivisitsvisa.html",
       "evidenceImage": "assets/dubaivisitsvisa-before-after-comparison.png",
       "summary": "Impressions climbed from 476K to 1.23M (+158.4%, approaching 3× peak daily run-rate), total clicks rose from 2.46K to 6.07K (+146.7%), CTR held steady at 0.5%, and average position improved from 10.7 to 7.4."
     },
@@ -119,7 +119,7 @@
       "project": "dubaivisitsvisa.com",
       "period": "Jan 19, 2026 – Apr 18, 2026 (90 days)",
       "source": "Google Search Console (Overview)",
-      "evidenceLink": "case-studies/dubaivisitsvisa.html#evidence",
+      "evidenceLink": "case-studies/dubaivisitsvisa.html",
       "evidenceImage": "assets/dubaivisitsvisa-performance-trend.png"
     },
     {
@@ -129,7 +129,7 @@
       "project": "uaevisaonline.com (9.02K clicks · 997K impressions in 28d; +361 clicks / ~50K impr. cohort)",
       "period": "Last 28 days (~Mar 22 – Apr 18, 2026) · Reported expansion cohort",
       "source": "Google Search Console (Insights)",
-      "evidenceLink": "case-studies/uaevisaonline.html#evidence",
+      "evidenceLink": "case-studies/uaevisaonline.html",
       "evidenceImage": "assets/uaevisaonline-trending-content-growth.png"
     },
     {
@@ -139,7 +139,7 @@
       "project": "emiratesvisaonline.com",
       "period": "Dec 2025 – Feb 2026 (Sustained through Apr 2026)",
       "source": "Referring Domains History Screenshot",
-      "evidenceLink": "case-studies/emiratesvisaonline.html#evidence",
+      "evidenceLink": "case-studies/emiratesvisaonline.html",
       "evidenceImage": "assets/emiratesvisaonline-end-973.jpeg"
     }
   ],
